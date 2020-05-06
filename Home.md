@@ -1,3 +1,8 @@
-The following packages are maintained here:
+# EspoCRM Extension Packages
 
+The following extension packages are maintained here:
+
+* [HookedFormulas] - an extension that changes the default Formula behaviour and provides formula computation on other hooks.
+* MassEmail.php Htmlizer Extension - provides the same capabilities to the MassEmailer of EspoCRM as to the PDF creator. 
+* Signals Extension - provides a way to update the front-end of EspoCRM using formulas in the backend. 
 
